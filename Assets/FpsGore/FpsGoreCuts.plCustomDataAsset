@@ -1,0 +1,158 @@
+HeaderV2
+{
+o
+{
+	Uuid %id{u4{3880379994048259215,5622833983831108650}}
+	s %t{"plAssetDocumentInfo"}
+	u3 %v{2}
+	s %n{"Header"}
+	p
+	{
+		s %AssetType{"CustomData"}
+		VarArray %Dependencies{}
+		Uuid %DocumentID{u4{3880379994048259215,5622833983831108650}}
+		u4 %Hash{10577351897187307}
+		VarArray %MetaInfo{}
+		VarArray %Outputs{}
+		VarArray %PackageDeps{}
+		VarArray %References{}
+	}
+}
+}
+Objects
+{
+o
+{
+	Uuid %id{u4{4662017274722571069,1819903414242285023}}
+	s %t{"plFpsGoreCuts"}
+	u3 %v{1}
+	p
+	{
+		VarArray %Cuts
+		{
+			Uuid{u4{3562622948694096812,8666853229261423978}}
+			Uuid{u4{5392444535701028124,8790274906935437091}}
+			Uuid{u4{18441184868006244445,2193414950012080867}}
+			Uuid{u4{10254375913227394608,6097761009247867138}}
+			Uuid{u4{44754617936420402,2581995103465958541}}
+		}
+	}
+}
+o
+{
+	Uuid %id{u4{3562622948694096812,8666853229261423978}}
+	s %t{"plFpsGoreCut"}
+	u3 %v{1}
+	p
+	{
+		f %AtDamage{30}
+		Angle %BladeAngle{f{0}}
+		Angle %BladeAngleVariance{f{0}}
+		f %BoneDamage{45}
+		s %DamageType{"{ aec7283e-a5cf-0b04-3bcd-35a9b2e736b3 }"}
+		f %Depth{0.12}
+		s %Kind{"plGoreWoundKind::Bullet"}
+		f %Length{0}
+		f %Width{0.045}
+	}
+}
+o
+{
+	Uuid %id{u4{5392444535701028124,8790274906935437091}}
+	s %t{"plFpsGoreCut"}
+	u3 %v{1}
+	p
+	{
+		f %AtDamage{45}
+		Angle %BladeAngle{f{0.35}}
+		Angle %BladeAngleVariance{f{0.6}}
+		f %BoneDamage{80}
+		s %DamageType{"{ 4c6d5267-aa1e-995b-116c-89905ac87fe0 }"}
+		f %Depth{0.07}
+		s %Kind{"plGoreWoundKind::Blade"}
+		f %Length{0.16}
+		f %Width{0.03}
+	}
+}
+o
+{
+	Uuid %id{u4{18441184868006244445,2193414950012080867}}
+	s %t{"plFpsGoreCut"}
+	u3 %v{1}
+	p
+	{
+		f %AtDamage{45}
+		Angle %BladeAngle{f{0.35}}
+		Angle %BladeAngleVariance{f{0.6}}
+		f %BoneDamage{80}
+		s %DamageType{"Melee"}
+		f %Depth{0.07}
+		s %Kind{"plGoreWoundKind::Blade"}
+		f %Length{0.16}
+		f %Width{0.03}
+	}
+}
+o
+{
+	Uuid %id{u4{10254375913227394608,6097761009247867138}}
+	s %t{"plFpsGoreCut"}
+	u3 %v{1}
+	p
+	{
+		f %AtDamage{80}
+		Angle %BladeAngle{f{0}}
+		Angle %BladeAngleVariance{f{0}}
+		f %BoneDamage{60}
+		s %DamageType{"{ 41e56488-a50e-644b-4074-d6b8fd283e27 }"}
+		f %Depth{0.1}
+		s %Kind{"plGoreWoundKind::Blast"}
+		f %Length{0}
+		f %Width{0.16}
+	}
+}
+o
+{
+	Uuid %id{u4{44754617936420402,2581995103465958541}}
+	s %t{"plFpsGoreCut"}
+	u3 %v{1}
+	p
+	{
+		f %AtDamage{80}
+		Angle %BladeAngle{f{0}}
+		Angle %BladeAngleVariance{f{0}}
+		f %BoneDamage{60}
+		s %DamageType{"Explosive"}
+		f %Depth{0.1}
+		s %Kind{"plGoreWoundKind::Blast"}
+		f %Length{0}
+		f %Width{0.16}
+	}
+}
+o
+{
+	Uuid %id{u4{15410876544079496930,4585400028117957455}}
+	s %t{"plCustomDataAssetProperties"}
+	u3 %v{1}
+	p
+	{
+		Uuid %Type{u4{4662017274722571069,1819903414242285023}}
+	}
+}
+o
+{
+	Uuid %id{u4{18096612296587978288,6449934965513159559}}
+	s %t{"plDocumentRoot"}
+	u3 %v{1}
+	s %n{"ObjectTree"}
+	p
+	{
+		VarArray %Children
+		{
+			Uuid{u4{15410876544079496930,4585400028117957455}}
+		}
+	}
+}
+}
+Types
+{
+}
