@@ -1,0 +1,20 @@
+# Components
+
+plFpsGoreComponent;FPS Gore
+plFpsGoreComponent::Cuts;Cuts;The size of the wounds that each damage type makes.
+plFpsGoreComponent::DropsWeapon;Drops Weapon;The character drops its weapon when it loses the arm that holds it, and can't use weapons any more until it is revived.
+
+# FPS Gore Cuts
+
+plFpsGoreCuts;FPS Gore Cuts
+plFpsGoreCuts::Cuts;Cuts;One entry per damage type. A damage type without an entry makes round wounds that grow with the damage.
+plFpsGoreCut;FPS Gore Cut
+plFpsGoreCut::DamageType;Damage Type
+plFpsGoreCut::Kind;Kind
+plFpsGoreCut::Width;Width
+plFpsGoreCut::Length;Length;Along the blade. 0 for a round wound.
+plFpsGoreCut::Depth;Depth
+plFpsGoreCut::AtDamage;At Damage;The damage that makes a wound of this size. Weaker hits make smaller ones and stronger hits bigger ones, from half to double. 0: always the same size.
+plFpsGoreCut::BoneDamage;Bone Damage;Hits with at least this much damage go through bone. 0: never.
+plFpsGoreCut::BladeAngle;Blade Angle;0 is a level cut, 90 an upright one.
+plFpsGoreCut::BladeAngleVariance;Blade Angle Variance;Each cut turns by up to this much in both directions.
