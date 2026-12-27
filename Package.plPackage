@@ -1,0 +1,43 @@
+// plasma.fpsgore — connects plasma.gore to plasma.fps: weapons cut in the size of their damage type, death and revive
+// reach the gore component, and a character that loses its weapon arm drops the weapon.
+//
+// The AUTHORED manifest, kept in source next to the plugin. Component hashes and sizes are NOT
+// here: the packaging step computes those and emits them into the published manifest.
+//
+// Field reference and validation rules: Docs/PluginPackageManagerPlan.html §05.
+
+PackageInfo
+{
+	string %Id{"plasma.fpsgore"}
+	string %Version{"0.1.0"}
+	string %Publisher{"PlasmaTechnology"}
+	string %License{"MIT"}
+	string %Homepage{"https://plasmagameengine.com"}
+
+	string %MinEngineVersion{"0.14.5"}
+	string %MaxEngineVersion{""}
+	string %AbiTag{"win64-msvc19-0.14.5-abi22-dev"}
+
+	string %DisplayName{"FPS Gore"}
+	string %Category{"Gameplay"}
+	string %Description{"Character Gore for the FPS Framework. Add FPS Gore to a character that has FPS Health: bullets, blades and blasts then cut in the size you set for their damage type, only hits that do damage leave wounds, death and revive are handled, and a character that loses its weapon arm drops the weapon."}
+
+	string %EditorPlugins{}
+	string %EditorEnginePlugins{}
+	string %RuntimePlugins{"plFpsGorePlugin"}
+	string %PackageDependencies{}
+
+	Requires { string %Id{"plasma.gore"} string %Range{"^0.1"} }
+	Requires { string %Id{"plasma.fps"} string %Range{"^2.0"} }
+
+	// The starter list of cuts and the viewport icon.
+	Mount { string %Path{"Assets"} string %RootName{"plasma.fpsgore"} bool %Writable{false} }
+
+	Localization { string %Path{"Localization"} }
+
+	Component { string %Name{"assets"} string %Platform{"any"} }
+	Component { string %Name{"manifest"} string %Platform{"any"} }
+	Component { string %Name{"runtime-win64"} string %Platform{"win64"} }
+	Component { string %Name{"runtime-linux64"} string %Platform{"linux64"} }
+	Component { string %Name{"localization"} string %Platform{"any"} }
+}
